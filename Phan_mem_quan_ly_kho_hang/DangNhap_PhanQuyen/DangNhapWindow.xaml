@@ -1,0 +1,24 @@
+<Window x:Class="Phan_mem_quan_ly_kho_hang.DangNhap_PhanQuyen.DangNhapWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Đăng nhập - Quản lý kho" Height="320" Width="380"
+        WindowStartupLocation="CenterScreen" ResizeMode="NoResize">
+    <StackPanel Margin="24" VerticalAlignment="Center">
+        <TextBlock Text="ĐĂNG NHẬP HỆ THỐNG" FontSize="18" FontWeight="Bold"
+                   HorizontalAlignment="Center" Margin="0,0,0,16"/>
+
+        <TextBlock Text="Mã công ty"/>
+        <TextBox x:Name="TxtMaCongTy" Margin="0,2,0,10" Padding="4"/>
+
+        <TextBlock Text="Tài khoản"/>
+        <TextBox x:Name="TxtTenDangNhap" Margin="0,2,0,10" Padding="4"/>
+
+        <TextBlock Text="Mật khẩu"/>
+        <PasswordBox x:Name="TxtMatKhau" Margin="0,2,0,10" Padding="4"/>
+
+        <TextBlock x:Name="TxtThongBao" Foreground="Red" TextWrapping="Wrap" Margin="0,0,0,8"/>
+
+        <Button x:Name="BtnDangNhap" Content="Đăng nhập" Height="32"
+                Click="BtnDangNhap_Click"/>
+    </StackPanel>
+</Window>

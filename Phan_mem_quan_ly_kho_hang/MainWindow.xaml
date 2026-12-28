@@ -6,7 +6,24 @@
         xmlns:local="clr-namespace:Phan_mem_quan_ly_kho_hang"
         mc:Ignorable="d"
         Title="MainWindow" Height="450" Width="800">
-    <Grid>
+    <DockPanel>
+        <Border DockPanel.Dock="Top" Background="#2d3748" Padding="10">
+            <Grid>
+                <TextBlock x:Name="TxtNguoiDung" Foreground="White" VerticalAlignment="Center"/>
+                <Button x:Name="BtnDangXuat" Content="Đăng xuất" HorizontalAlignment="Right"
+                        Width="90" Click="BtnDangXuat_Click"/>
+            </Grid>
+        </Border>
 
-    </Grid>
+        <!-- Menu các màn hình: ẩn/hiện theo vai trò ngay trong code-behind (MainWindow.xaml.cs) -->
+        <StackPanel DockPanel.Dock="Left" Width="180" Background="#edf2f7">
+            <Button x:Name="BtnDanhMucHangHoa" Content="Danh mục hàng hóa" Margin="8,16,8,4" Padding="4"/>
+            <Button x:Name="BtnNhapKho" Content="Nhập kho" Margin="8,4" Padding="4"/>
+            <Button x:Name="BtnXuatKho" Content="Xuất kho" Margin="8,4" Padding="4"/>
+            <Button x:Name="BtnDashboard" Content="Dashboard / Báo cáo" Margin="8,4" Padding="4"/>
+            <Button x:Name="BtnQuanLyNguoiDung" Content="Quản lý người dùng" Margin="8,4" Padding="4"/>
+        </StackPanel>
+
+        <Grid/>
+    </DockPanel>
 </Window>
