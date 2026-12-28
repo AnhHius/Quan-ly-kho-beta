@@ -1,0 +1,1250 @@
+{
+  "packageGovernance": {
+    "totalDistinctPackages": 40,
+    "totalVersionDriftInstances": 0,
+    "targetFramework": "net10.0",
+    "packages": [
+      {
+        "name": "Humanizer.Core",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2.14.1",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2.14.1",
+            "projects": [
+              "QuanLyKho.Api"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.AspNetCore.OpenApi",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "10.0.14",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "10.0.14",
+            "projects": [
+              "QuanLyKho.Api"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Build",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "17.7.2",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "17.7.2",
+            "projects": [
+              "QuanLyKho.Api"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Build.Framework",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "17.14.28",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "17.14.28",
+            "projects": [
+              "QuanLyKho.Api"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Build.Tasks.Core",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "17.14.28",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "17.14.28",
+            "projects": [
+              "QuanLyKho.Api"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Build.Utilities.Core",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "17.14.28",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "17.14.28",
+            "projects": [
+              "QuanLyKho.Api"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.CodeAnalysis.Analyzers",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "3.11.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "3.11.0",
+            "projects": [
+              "QuanLyKho.Api"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.CodeAnalysis.Common",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.14.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.14.0",
+            "projects": [
+              "QuanLyKho.Api"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.CodeAnalysis.CSharp",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.14.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.14.0",
+            "projects": [
+              "QuanLyKho.Api"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.CodeAnalysis.CSharp.Workspaces",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.14.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.14.0",
+            "projects": [
+              "QuanLyKho.Api"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.CodeAnalysis.Workspaces.Common",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.14.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.14.0",
+            "projects": [
+              "QuanLyKho.Api"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.CodeAnalysis.Workspaces.MSBuild",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.14.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.14.0",
+            "projects": [
+              "QuanLyKho.Api"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.EntityFrameworkCore",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "10.0.4",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "10.0.4",
+            "projects": [
+              "QuanLyKho.Api"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.EntityFrameworkCore.Abstractions",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "10.0.4",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "10.0.4",
+            "projects": [
+              "QuanLyKho.Api"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.EntityFrameworkCore.Analyzers",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "10.0.4",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "10.0.4",
+            "projects": [
+              "QuanLyKho.Api"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.EntityFrameworkCore.Design",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "10.0.1",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "10.0.1",
+            "projects": [
+              "QuanLyKho.Api"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.EntityFrameworkCore.Relational",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "10.0.4",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "10.0.4",
+            "projects": [
+              "QuanLyKho.Api"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Extensions.DependencyModel",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "10.0.1",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "10.0.1",
+            "projects": [
+              "QuanLyKho.Api"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.NET.StringTools",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "17.14.28",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "17.14.28",
+            "projects": [
+              "QuanLyKho.Api"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.OpenApi",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2.12.2",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2.12.2",
+            "projects": [
+              "QuanLyKho.Api"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Mono.TextTemplating",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "3.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "3.0.0",
+            "projects": [
+              "QuanLyKho.Api"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Newtonsoft.Json",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "13.0.3",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "13.0.3",
+            "projects": [
+              "QuanLyKho.Api"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Npgsql",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "10.0.2",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "10.0.2",
+            "projects": [
+              "QuanLyKho.Api"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Npgsql.EntityFrameworkCore.PostgreSQL",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "10.0.1",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "10.0.1",
+            "projects": [
+              "QuanLyKho.Api"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.CodeDom",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "9.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "9.0.0",
+            "projects": [
+              "QuanLyKho.Api"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Composition",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "9.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "9.0.0",
+            "projects": [
+              "QuanLyKho.Api"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Composition.AttributedModel",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "9.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "9.0.0",
+            "projects": [
+              "QuanLyKho.Api"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Composition.Convention",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "9.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "9.0.0",
+            "projects": [
+              "QuanLyKho.Api"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Composition.Hosting",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "9.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "9.0.0",
+            "projects": [
+              "QuanLyKho.Api"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Composition.Runtime",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "9.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "9.0.0",
+            "projects": [
+              "QuanLyKho.Api"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Composition.TypedParts",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "9.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "9.0.0",
+            "projects": [
+              "QuanLyKho.Api"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Configuration.ConfigurationManager",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "9.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "9.0.0",
+            "projects": [
+              "QuanLyKho.Api"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Formats.Asn1",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "11.0.0-rc.3.26522.148",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "11.0.0-rc.3.26522.148",
+            "projects": [
+              "QuanLyKho.Api"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Formats.Nrbf",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "9.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "9.0.0",
+            "projects": [
+              "QuanLyKho.Api"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Reflection.MetadataLoadContext",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "7.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "7.0.0",
+            "projects": [
+              "QuanLyKho.Api"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Resources.Extensions",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "9.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "9.0.0",
+            "projects": [
+              "QuanLyKho.Api"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Security.Cryptography.Pkcs",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "11.0.0-rc.3.26522.148",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "11.0.0-rc.3.26522.148",
+            "projects": [
+              "QuanLyKho.Api"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Security.Cryptography.ProtectedData",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "9.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "9.0.0",
+            "projects": [
+              "QuanLyKho.Api"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Security.Permissions",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "9.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "9.0.0",
+            "projects": [
+              "QuanLyKho.Api"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Windows.Extensions",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "9.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "9.0.0",
+            "projects": [
+              "QuanLyKho.Api"
+            ],
+            "isRecommended": true
+          }
+        ]
+      }
+    ]
+  },
+  "projects": [
+    {
+      "name": "Phan_mem_quan_ly_kho_hang",
+      "path": "Phan_mem_quan_ly_kho_hang\\Phan_mem_quan_ly_kho_hang.csproj",
+      "isSdk": true,
+      "currentFrameworks": [
+        "net8.0-windows"
+      ],
+      "targetFramework": "net10.0",
+      "dependencies": {
+        "packages": [],
+        "assemblies": [],
+        "projectReferences": [],
+        "frameworkReferences": []
+      }
+    },
+    {
+      "name": "QuanLyKho.Api",
+      "path": "QuanLyKho.Api\\QuanLyKho.Api.csproj",
+      "isSdk": true,
+      "currentFrameworks": [
+        "net10.0"
+      ],
+      "targetFramework": "net10.0",
+      "dependencies": {
+        "packages": [
+          {
+            "name": "Humanizer.Core",
+            "version": "2.14.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore.Design \u003E Humanizer.Core"
+            ]
+          },
+          {
+            "name": "Microsoft.AspNetCore.OpenApi",
+            "version": "10.0.14",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "QuanLyKho.Api\\QuanLyKho.Api.csproj"
+              }
+            ],
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": ""
+          },
+          {
+            "name": "Microsoft.Build",
+            "version": "17.7.2",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore.Design \u003E Microsoft.CodeAnalysis.Workspaces.MSBuild \u003E Microsoft.Build"
+            ]
+          },
+          {
+            "name": "Microsoft.Build.Framework",
+            "version": "17.14.28",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore.Design \u003E Microsoft.Build.Framework"
+            ]
+          },
+          {
+            "name": "Microsoft.Build.Tasks.Core",
+            "version": "17.14.28",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore.Design \u003E Microsoft.Build.Tasks.Core"
+            ]
+          },
+          {
+            "name": "Microsoft.Build.Utilities.Core",
+            "version": "17.14.28",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore.Design \u003E Microsoft.Build.Utilities.Core"
+            ]
+          },
+          {
+            "name": "Microsoft.CodeAnalysis.Analyzers",
+            "version": "3.11.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore.Design \u003E Microsoft.CodeAnalysis.CSharp \u003E Microsoft.CodeAnalysis.Analyzers"
+            ]
+          },
+          {
+            "name": "Microsoft.CodeAnalysis.Common",
+            "version": "4.14.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore.Design \u003E Microsoft.CodeAnalysis.CSharp \u003E Microsoft.CodeAnalysis.Common"
+            ]
+          },
+          {
+            "name": "Microsoft.CodeAnalysis.CSharp",
+            "version": "4.14.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore.Design \u003E Microsoft.CodeAnalysis.CSharp"
+            ]
+          },
+          {
+            "name": "Microsoft.CodeAnalysis.CSharp.Workspaces",
+            "version": "4.14.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore.Design \u003E Microsoft.CodeAnalysis.CSharp.Workspaces"
+            ]
+          },
+          {
+            "name": "Microsoft.CodeAnalysis.Workspaces.Common",
+            "version": "4.14.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore.Design \u003E Microsoft.CodeAnalysis.CSharp.Workspaces \u003E Microsoft.CodeAnalysis.Workspaces.Common"
+            ]
+          },
+          {
+            "name": "Microsoft.CodeAnalysis.Workspaces.MSBuild",
+            "version": "4.14.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore.Design \u003E Microsoft.CodeAnalysis.Workspaces.MSBuild"
+            ]
+          },
+          {
+            "name": "Microsoft.EntityFrameworkCore",
+            "version": "10.0.4",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Npgsql.EntityFrameworkCore.PostgreSQL \u003E Microsoft.EntityFrameworkCore"
+            ]
+          },
+          {
+            "name": "Microsoft.EntityFrameworkCore.Abstractions",
+            "version": "10.0.4",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Npgsql.EntityFrameworkCore.PostgreSQL \u003E Microsoft.EntityFrameworkCore \u003E Microsoft.EntityFrameworkCore.Abstractions"
+            ]
+          },
+          {
+            "name": "Microsoft.EntityFrameworkCore.Analyzers",
+            "version": "10.0.4",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Npgsql.EntityFrameworkCore.PostgreSQL \u003E Microsoft.EntityFrameworkCore \u003E Microsoft.EntityFrameworkCore.Analyzers"
+            ]
+          },
+          {
+            "name": "Microsoft.EntityFrameworkCore.Design",
+            "version": "10.0.1",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "QuanLyKho.Api\\QuanLyKho.Api.csproj"
+              }
+            ],
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": ""
+          },
+          {
+            "name": "Microsoft.EntityFrameworkCore.Relational",
+            "version": "10.0.4",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore.Design \u003E Microsoft.EntityFrameworkCore.Relational"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.DependencyModel",
+            "version": "10.0.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore.Design \u003E Microsoft.Extensions.DependencyModel"
+            ]
+          },
+          {
+            "name": "Microsoft.NET.StringTools",
+            "version": "17.14.28",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore.Design \u003E Microsoft.Build.Tasks.Core \u003E Microsoft.NET.StringTools"
+            ]
+          },
+          {
+            "name": "Microsoft.OpenApi",
+            "version": "2.12.2",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.AspNetCore.OpenApi \u003E Microsoft.OpenApi"
+            ]
+          },
+          {
+            "name": "Mono.TextTemplating",
+            "version": "3.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore.Design \u003E Mono.TextTemplating"
+            ]
+          },
+          {
+            "name": "Newtonsoft.Json",
+            "version": "13.0.3",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore.Design \u003E Newtonsoft.Json"
+            ]
+          },
+          {
+            "name": "Npgsql",
+            "version": "10.0.2",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Npgsql.EntityFrameworkCore.PostgreSQL \u003E Npgsql"
+            ]
+          },
+          {
+            "name": "Npgsql.EntityFrameworkCore.PostgreSQL",
+            "version": "10.0.1",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "QuanLyKho.Api\\QuanLyKho.Api.csproj"
+              }
+            ],
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": ""
+          },
+          {
+            "name": "System.CodeDom",
+            "version": "9.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore.Design \u003E Microsoft.Build.Tasks.Core \u003E System.CodeDom"
+            ]
+          },
+          {
+            "name": "System.Composition",
+            "version": "9.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore.Design \u003E Microsoft.CodeAnalysis.CSharp.Workspaces \u003E System.Composition"
+            ]
+          },
+          {
+            "name": "System.Composition.AttributedModel",
+            "version": "9.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore.Design \u003E Microsoft.CodeAnalysis.CSharp.Workspaces \u003E System.Composition \u003E System.Composition.AttributedModel"
+            ]
+          },
+          {
+            "name": "System.Composition.Convention",
+            "version": "9.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore.Design \u003E Microsoft.CodeAnalysis.CSharp.Workspaces \u003E System.Composition \u003E System.Composition.Convention"
+            ]
+          },
+          {
+            "name": "System.Composition.Hosting",
+            "version": "9.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore.Design \u003E Microsoft.CodeAnalysis.CSharp.Workspaces \u003E System.Composition \u003E System.Composition.Hosting"
+            ]
+          },
+          {
+            "name": "System.Composition.Runtime",
+            "version": "9.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore.Design \u003E Microsoft.CodeAnalysis.CSharp.Workspaces \u003E System.Composition \u003E System.Composition.Runtime"
+            ]
+          },
+          {
+            "name": "System.Composition.TypedParts",
+            "version": "9.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore.Design \u003E Microsoft.CodeAnalysis.CSharp.Workspaces \u003E System.Composition \u003E System.Composition.TypedParts"
+            ]
+          },
+          {
+            "name": "System.Configuration.ConfigurationManager",
+            "version": "9.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore.Design \u003E Microsoft.Build.Tasks.Core \u003E System.Configuration.ConfigurationManager"
+            ]
+          },
+          {
+            "name": "System.Formats.Asn1",
+            "version": "11.0.0-rc.3.26522.148",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "System.Security.Cryptography.Pkcs \u003E System.Formats.Asn1"
+            ]
+          },
+          {
+            "name": "System.Formats.Nrbf",
+            "version": "9.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore.Design \u003E Microsoft.Build.Tasks.Core \u003E System.Formats.Nrbf"
+            ]
+          },
+          {
+            "name": "System.Reflection.MetadataLoadContext",
+            "version": "7.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore.Design \u003E Microsoft.CodeAnalysis.Workspaces.MSBuild \u003E Microsoft.Build \u003E System.Reflection.MetadataLoadContext"
+            ]
+          },
+          {
+            "name": "System.Resources.Extensions",
+            "version": "9.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore.Design \u003E Microsoft.Build.Tasks.Core \u003E System.Resources.Extensions"
+            ]
+          },
+          {
+            "name": "System.Security.Cryptography.Pkcs",
+            "version": "11.0.0-rc.3.26522.148",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "QuanLyKho.Api\\QuanLyKho.Api.csproj"
+              }
+            ],
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": ""
+          },
+          {
+            "name": "System.Security.Cryptography.ProtectedData",
+            "version": "9.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore.Design \u003E Microsoft.Build.Tasks.Core \u003E System.Security.Cryptography.ProtectedData"
+            ]
+          },
+          {
+            "name": "System.Security.Permissions",
+            "version": "9.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore.Design \u003E Microsoft.CodeAnalysis.Workspaces.MSBuild \u003E System.Security.Permissions"
+            ]
+          },
+          {
+            "name": "System.Windows.Extensions",
+            "version": "9.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore.Design \u003E Microsoft.CodeAnalysis.Workspaces.MSBuild \u003E System.Windows.Extensions"
+            ]
+          }
+        ],
+        "assemblies": [],
+        "projectReferences": [],
+        "frameworkReferences": []
+      }
+    }
+  ]
+}
