@@ -13,11 +13,11 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddOpenApi();
 builder.Services.AddControllers();
 
-// === CSDL trung tâm (Neon) - chứa danh sách công ty (Organizations) ===
+//  CSDL trung tâm (Neon) - chứa danh sách công ty (Organizations) 
 builder.Services.AddDbContext<CatalogDbContext>(options =>
     options.UseNpgsql(builder.Configuration.GetConnectionString("CatalogConnection")));
 
-// === Nhóm 1: Đăng nhập & phân quyền ===
+// Nhóm 1: Đăng nhập & phân quyền
 builder.Services.AddScoped<TenantResolver>();
 builder.Services.AddScoped<AuthService>();
 builder.Services.AddScoped<CurrentTenant>();
@@ -69,5 +69,4 @@ app.UseAuthorization();
 app.UseMiddleware<TenantMiddleware>(); // phải đứng SAU UseAuthentication/UseAuthorization
 
 app.MapControllers();
-
 app.Run();
